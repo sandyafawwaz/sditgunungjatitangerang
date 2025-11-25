@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<body>
+    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website SDIT Gunung Jati</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f6e9d9;
+  color: white;
+}
+.top-bar {
+  background: #7a051f;
+  color: white;
+  padding: 5px 20px;
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+.social-icons a {
+  color: white;
+  margin-left: 15px;
+  font-size: 20px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ffcc00;
+}
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-image: url('Gunjat.jpg'); 
+  background-size: cover;
+  background-position: center top;
+  padding: 20px 30px;
+  margin: 30px;
+  border-radius: 20px;
+  opacity: 0;
+    animation: fadeDown 1s ease forwards;
+}
+
+.judul {
+  text-align: center;
+  margin-top: 20px;
+  color: #7a051f;
+  flex-wrap: wrap;
+  font-size: 40px;
+  opacity: 0;
+  animation: fadeDown 5s ease forwards;
+}
+
+.visi {
+  text-align: center;
+  background-color: #7a051f;
+  border-radius: 20px;
+  align-items: center;
+  padding: 20px 5px;
+  margin: 50px;
+  color: #f6e9d9;
+  flex-wrap: wrap;
+  font-size: 25px;
+  opacity: 0;
+  animation: fadeDown 3s ease forwards;
+
+}
+
+.misi {
+  text-align: center;
+  background-color: #7a051f;
+  border-radius: 20px;
+  align-items: center;
+  padding: 20px 5px;
+  margin: 50px;
+  color: #f6e9d9;
+  flex-wrap: wrap;
+  font-size: 25px;
+  opacity: 0;
+  animation: fadeDown 3s ease forwards;
+
+}
+
+ol {
+  text-align: left;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 130px;
+  height: 150px;
+}
+
+.logo .text h3 {
+  margin: 0;
+  color: #043222;
+}
+
+.logo .text p {
+  margin: 0;
+  color: #043222;
+  font-size: 12px;
+}
+
+/* Nav links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 50px;
+  padding-left: 450px;
+  margin-top: -100px;
+}
+
+.nav-links a {
+  color: #043222;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #f6e9d9;
+}
+
+.badge {
+  width: 60px;
+  height: 60px;
+}
+
+footer {
+  background-color: #7a051f;
+  color: #ccc;
+  padding: 40px 60px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.footer-info {
+  flex: 1;
+  min-width: 300px;
+}
+
+.footer-info h3 {
+  color: #fff;
+  margin-bottom: 15px;
+}
+
+.footer-info p {
+  margin: 8px 0;
+  font-size: 15px;
+}
+
+.footer-info i {
+  color: gray;
+  margin-right: 10px;
+}
+
+.footer-info a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-info a:hover {
+  text-decoration: underline;
+}
+
+.location-card {
+  flex: 1;
+  min-width: 300px;
+  height: 400px;
+  text-align: center;
+  background-color:#7a051f;
+  border: 1px solid #7a051f;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.location-card:hover {
+  transform: translateY(-5px);
+  background-color: #7a051f;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+}
+
+.card-content {
+  padding: 30px;
+  height: 200px;
+  background-image: url(Gunjat.jpg);
+  background-size: cover;
+  border-radius: 10px;
+}
+
+.card-content h4 {
+  margin-bottom: 8px;
+  color: #fff;
+}
+
+.card-content p {
+  font-size: 14px;
+  color: #bbb;
+}
+
+.watermark {
+    position:relative;
+    top: 280px;
+    left: 0px;
+    font-size: 12px;
+    color: #f6e9d9; 
+    opacity: 0.5; 
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+</head>
+<body>
+
+   <div class="top-bar">
+    <span>📞 (021) 5919 997</span>
+    <span>✉️ sd@gunungjati.sch.id</span>
+  
+<div class="social-icons">
+    <a href="https://www.instagram.com/sditgunungjati?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw== " target="_blank" title="Instagram">
+      <i class="fab fa-instagram"></i><span>sditgunungjati</span>
+    </a>
+  </div>
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</div>
+  <nav class="navbar">
+    <div class="logo">
+      <img src="Logo.png" alt="Logo Sekolah">
+      <div class="text">
+        <h3>Yayasan Gunung Jati</h3>
+        <p>Tangerang </p>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Beranda</a></li>
+      <li><a href="Tentang Kami.html">Tentang Kami</a></li>
+      <li><a href="Visi & Misi.html">Visi & Misi</a></li>
+      <li><a href="Prestasi.html">Prestasi</a></li>
+      <li><a href="Daftar Guru.html">Daftar Guru</a></li>
+   </ul>
+  </nav>
+
+  <h2 class="judul">VISI & MISI SDIT GUNUNG JATI</h2>
+<nav class="visi">
+  <h4>Visi</h4>
+  <p>Menjadi Yayasan terkemuka dengan mengutamakan kualitas sumber daya manusia 
+    yang memiliki ilmu pengetahuan dan berakhlak mulia bagi kesejahteraan umat</p>
+</nav>
+<nav class="misi">
+  <h4>Misi</h4>
+  <ol>
+    <li>Menjaga kelangsungan hidup dan menyelenggarakan pendidikan berdasarkan sendi-sendi agama Isam untuk menghasilkan sumber daya manusia bertakwa, beriman, peka terhadap lingkungan dan mampu menghadapi tantangan pada masa depan.</li>
+    <li>Melaksanakan pengembangan ilmu pengetahuan, teknologi dan seni yang dapat diabdikan kepada masyarakat demi kesejahteraan umat manusia.</li>
+    <li>Menjunjung tinggi harkat dan mertabat serta nilai-nilai kemanusiaan sesuai dengan ajaran agama Islam, akhlak dan budi pekerti yang luhur bangsa Indonesia</li>
+  </ol>
+</nav>
+
+<div style="min-height: 20vh;"></div>
+  <footer>
+    <div class="footer-container">
+      <div class="footer-info">
+        <h3>Yayasan Gunung Jati</h3>
+        <p><i class="fas fa-map-marker-alt"></i> Jalan Besi Raya Kav. No. 1, Perumnas II, Tangerang</p>
+        <p><i class="fas fa-phone-alt"></i> (021) 5919 997</p>
+        <p><i class="fas fa-envelope"></i>yayasan@gunungjati.sch.id</p>
+        <p class="watermark">Sandya Fawwaz Hariyady</p>
+      </div>
+       <div class="location-card">
+         <h4>Lihat Lokasi di Google Maps</h4>
+        <a href="https://maps.app.goo.gl/uvaM7LRzbFN62i6J9"
+         target="_blank"
+         class="location-card">
+        <div class="card-content">
+          <i class="map-marked-alt"></i>
+    </div>
+    <h4>Tekan Disini</h4>
+  </footer>
+</body>
+</html>
+ 
